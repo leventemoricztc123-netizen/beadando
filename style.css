@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css?family=Press+Start+2P&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    background-color: #222;
+    color: #eee;
+    font-family: 'Press Start 2P', sans-serif;
+}
+
+header{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(3, auto);
+    gap: 2rem;
+    padding: 2rem;
+    border-bottom: 7px solid #eee;
+}
+
+.between{
+    font-size: 1.4rem;
+    justify-content: end;
+    align-self: center;
+}
+
+h1{
+    grid-column: 1 / -1;
+    grid-row: 2;
+    text-align: center;
+    font-size: 4rem;
+}
+
+.number{
+    grid-column: 1 / -1;
+    grid-row: 3;
+    justify-self: center;
+    width: 15rem;
+    padding:  3rem 0;
+    background-color: #eee;
+    color: #333;
+    font-size: 6rem;
+    text-align: center;
+}
+
+main{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 4rem;
+    padding: 4rem 2rem;
+}
+input{
+    color: #eee;
+}
+
+.left,.right{
+    flex: 1;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+}
+
+.guess{
+    width: 25rem;
+    padding: 2.5rem;
+    background: transparent;
+    border: 4pxx solid #eee;
+    color: #333;
+    font-family: inherit;
+    font-size: 5rem;
+    text-align: center;
+}
+
+.right{
+    font-size: 2rem;
+}
+
+.message{
+    margin-bottom: 4rem;
+}
+
+.label-score{
+    margin-bottom: 2rem;
+}
+
+.btn{
+    border: none;
+    background-color: #eee;
+    color: #222;
+    font-family: inherit;
+    font-size: 2rem;
+    padding: 2rem 3rem;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: #ccc;
+}
+
