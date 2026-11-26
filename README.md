@@ -1,0 +1,2 @@
+# beadando
+Beadandó Péntek delutánra
